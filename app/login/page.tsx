@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function LoginDemo(){return <main className="mx-auto max-w-md px-6 py-20"><Link href="/" className="font-bold">← foodrescue</Link><h1 className="mt-12 text-4xl font-semibold">Demo access</h1><p className="mt-4 leading-7 text-slate-600">This standalone demonstration has no accounts or passwords. Choose a clearly labelled demo role to explore the workflow.</p><Link href="/demo" className="mt-7 inline-block rounded-full bg-forest px-6 py-3 text-white">Choose demo role</Link></main>}
